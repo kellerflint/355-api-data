@@ -13,6 +13,7 @@ function App() {
       .then(data => {
         console.log(data)
         setCountries(data)
+        console.log(countries) // what will the value be?
       })
   }, [])
 
